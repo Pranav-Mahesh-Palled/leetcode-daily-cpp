@@ -1,0 +1,8 @@
+# Raw notebook exports and large PDFs (keep locally, do not commit)
+LeetCode Solutions Day 1 to Day 126.pdf
+Leetcode_Solutions_105_to_126.md
+*.pdf
+
+# Temporary scratch scripts
+scratch/
+*.tmp

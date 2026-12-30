@@ -1,6 +1,6 @@
 # Daily LeetCode Challenge — Optimized C++ Solutions
 
-A structured, production-grade repository containing **104 LeetCode problem solutions** in **Modern C++**, refactored and optimized with guidance from Gemini. Each solution emphasizes theoretical time/space optimality, modern C++ idioms, and clean engineering practices.
+A structured, production-grade repository containing **126 LeetCode problem solutions** in **Modern C++**, refactored and optimized with guidance from Gemini. Each solution emphasizes theoretical time/space optimality, modern C++ idioms, and clean engineering practices.
 
 ---
 
@@ -8,7 +8,7 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Problems Solved** | **104 / 104** |
+| **Total Problems Solved** | **126 / 126** |
 | **Language** | **C++ (Modern C++17 / C++20)** |
 | **Topic Categories** | **15 Topics** |
 | **Refactoring Principles** | Zero heap churn, pass-by-reference/move semantics, fail-fast pruning, cache locality |
@@ -19,27 +19,27 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 
 | Topic Category | Problems Solved |
 | :--- | :---: |
-| [Arrays](#arrays) | **5** |
+| [Arrays](#arrays) | **7** |
 | [Backtracking](#backtracking) | **11** |
-| [Binary_Search](#binary_search) | **7** |
-| [Bit_Manipulation](#bit_manipulation) | **4** |
-| [Dynamic_Programming](#dynamic_programming) | **12** |
+| [Binary_Search](#binary_search) | **8** |
+| [Bit_Manipulation](#bit_manipulation) | **6** |
+| [Dynamic_Programming](#dynamic_programming) | **13** |
 | [Greedy](#greedy) | **3** |
-| [Intervals](#intervals) | **2** |
-| [Linked_List](#linked_list) | **13** |
-| [Math](#math) | **9** |
+| [Intervals](#intervals) | **3** |
+| [Linked_List](#linked_list) | **16** |
+| [Math](#math) | **12** |
 | [Matrix](#matrix) | **5** |
 | [Sorting](#sorting) | **1** |
-| [Stack](#stack) | **2** |
-| [Strings](#strings) | **9** |
-| [Trees](#trees) | **11** |
-| [Two_Pointers](#two_pointers) | **10** |
+| [Stack](#stack) | **4** |
+| [Strings](#strings) | **12** |
+| [Trees](#trees) | **14** |
+| [Two_Pointers](#two_pointers) | **11** |
 
 ---
 
 ## 📑 Index of Solutions by Topic
 
-### <a id="arrays"></a>Arrays (5 Problems)
+### <a id="arrays"></a>Arrays (7 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -48,6 +48,8 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 51 | **Best Time to Buy and Sell Stock** | `O(N)` | `O(1)` | [Day_51_Best_Time_to_Buy_and_Sell_Stock.cpp](Arrays/Day_51_Best_Time_to_Buy_and_Sell_Stock.cpp) |
 | Day 64 | **Group Anagrams** | `Sorted Key: O(N⋅K log K) / Frequency Key: O(N⋅K)` | `Sorted Key: O(N⋅K) / Frequency Key: O(N⋅K)` | [Day_64_Group_Anagrams.cpp](Arrays/Day_64_Group_Anagrams.cpp) |
 | Day 84 | **Majority Element** | `O(N)` | `O(1)` | [Day_84_Majority_Element.cpp](Arrays/Day_84_Majority_Element.cpp) |
+| Day 110 | **Contains Duplicate** | `O(N log N)` | `O(log N)` | [Day_110_Contains_Duplicate.cpp](Arrays/Day_110_Contains_Duplicate.cpp) |
+| Day 111 | **Contains Duplicate II** | `O(N)` | `O(min(N, k))` | [Day_111_Contains_Duplicate_II.cpp](Arrays/Day_111_Contains_Duplicate_II.cpp) |
 
 ### <a id="backtracking"></a>Backtracking (11 Problems)
 
@@ -65,7 +67,7 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 98 | **Subsets II** | `O(N⋅2N)` | `O(N)` | [Day_98_Subsets_II.cpp](Backtracking/Day_98_Subsets_II.cpp) |
 | Day 102 | **Restore IP Addresses** | `O(1)` | `O(1)` | [Day_102_Restore_IP_Addresses.cpp](Backtracking/Day_102_Restore_IP_Addresses.cpp) |
 
-### <a id="binary_search"></a>Binary Search (7 Problems)
+### <a id="binary_search"></a>Binary Search (8 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -76,8 +78,9 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 41 | **Search in Rotated Sorted Array** | `O(logN)` | `O(1)` | [Day_41_Search_in_Rotated_Sorted_Array.cpp](Binary_Search/Day_41_Search_in_Rotated_Sorted_Array.cpp) |
 | Day 87 | **Search a 2D Matrix** | `O(log(M×N))` | `O(1)` | [Day_87_Search_a_2D_Matrix.cpp](Binary_Search/Day_87_Search_a_2D_Matrix.cpp) |
 | Day 94 | **Search in Rotated Sorted Array II** | `O(logN)` | `O(1)` | [Day_94_Search_in_Rotated_Sorted_Array_II.cpp](Binary_Search/Day_94_Search_in_Rotated_Sorted_Array_II.cpp) |
+| Day 124 | **First Bad Version** | `O(log N)` | `O(1)` | [Day_124_First_Bad_Version.cpp](Binary_Search/Day_124_First_Bad_Version.cpp) |
 
-### <a id="bit_manipulation"></a>Bit Manipulation (4 Problems)
+### <a id="bit_manipulation"></a>Bit Manipulation (6 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -85,8 +88,10 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 89 | **Reverse Bits** | `O(1)` | `O(1)` | [Day_89_Reverse_Bits.cpp](Bit_Manipulation/Day_89_Reverse_Bits.cpp) |
 | Day 97 | **Gray Code** | `O(2^n)` | `O(1)` | [Day_97_Gray_Code.cpp](Bit_Manipulation/Day_97_Gray_Code.cpp) |
 | Day 101 | **Number of 1 Bits** | `O(K)` | `O(1)` | [Day_101_Number_of_1_Bits.cpp](Bit_Manipulation/Day_101_Number_of_1_Bits.cpp) |
+| Day 116 | **Power of Two** | `O(1)` | `O(1)` | [Day_116_Power_of_Two.cpp](Bit_Manipulation/Day_116_Power_of_Two.cpp) |
+| Day 123 | **Missing Number** | `O(N)` | `O(1)` | [Day_123_Missing_Number.cpp](Bit_Manipulation/Day_123_Missing_Number.cpp) |
 
-### <a id="dynamic_programming"></a>Dynamic Programming (12 Problems)
+### <a id="dynamic_programming"></a>Dynamic Programming (13 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -102,6 +107,7 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 81 | **Edit Distance** | `O(M×N)` | `O(min(M,N))` | [Day_81_Edit_Distance.cpp](Dynamic_Programming/Day_81_Edit_Distance.cpp) |
 | Day 99 | **Decode Ways** | `O(N)` | `O(1)` | [Day_99_Decode_Ways.cpp](Dynamic_Programming/Day_99_Decode_Ways.cpp) |
 | Day 103 | **Unique Binary Search Trees** | `O(N)` | `O(1)` | [Day_103_Unique_Binary_Search_Trees.cpp](Dynamic_Programming/Day_103_Unique_Binary_Search_Trees.cpp) |
+| Day 108 | **Interleaving String** | `O(M * N)` | `O(min(M, N))` | [Day_108_Interleaving_String.cpp](Dynamic_Programming/Day_108_Interleaving_String.cpp) |
 
 ### <a id="greedy"></a>Greedy (3 Problems)
 
@@ -111,14 +117,15 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 60 | **Jump Game** | `O(N)` | `O(1)` | [Day_60_Jump_Game.cpp](Greedy/Day_60_Jump_Game.cpp) |
 | Day 61 | **Jump Game II** | `O(N)` | `O(1)` | [Day_61_Jump_Game_II.cpp](Greedy/Day_61_Jump_Game_II.cpp) |
 
-### <a id="intervals"></a>Intervals (2 Problems)
+### <a id="intervals"></a>Intervals (3 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
 | Day 68 | **Merge Intervals** | `O(NlogN)` | `O(1)` | [Day_68_Merge_Intervals.cpp](Intervals/Day_68_Merge_Intervals.cpp) |
 | Day 69 | **Insert Interval** | `O(N)` | `O(1)` | [Day_69_Insert_Interval.cpp](Intervals/Day_69_Insert_Interval.cpp) |
+| Day 115 | **Summary Ranges** | `O(N)` | `O(1)` | [Day_115_Summary_Ranges.cpp](Intervals/Day_115_Summary_Ranges.cpp) |
 
-### <a id="linked_list"></a>Linked List (13 Problems)
+### <a id="linked_list"></a>Linked List (16 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -135,8 +142,11 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 95 | **Remove Duplicates from Sorted List II** | `O(N)` | `O(1)` | [Day_95_Remove_Duplicates_from_Sorted_List_II.cpp](Linked_List/Day_95_Remove_Duplicates_from_Sorted_List_II.cpp) |
 | Day 96 | **Partition List** | `O(N)` | `O(1)` | [Day_96_Partition_List.cpp](Linked_List/Day_96_Partition_List.cpp) |
 | Day 100 | **Reverse Linked List II** | `O(N)` | `O(1)` | [Day_100_Reverse_Linked_List_II.cpp](Linked_List/Day_100_Reverse_Linked_List_II.cpp) |
+| Day 106 | **Remove Linked List Elements** | `O(N)` | `O(1)` | [Day_106_Remove_Linked_List_Elements.cpp](Linked_List/Day_106_Remove_Linked_List_Elements.cpp) |
+| Day 109 | **Reverse Linked List** | `O(N)` | `O(1)` | [Day_109_Reverse_Linked_List.cpp](Linked_List/Day_109_Reverse_Linked_List.cpp) |
+| Day 118 | **Palindrome Linked List** | `O(N)` | `O(1)` | [Day_118_Palindrome_Linked_List.cpp](Linked_List/Day_118_Palindrome_Linked_List.cpp) |
 
-### <a id="math"></a>Math (9 Problems)
+### <a id="math"></a>Math (12 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -149,6 +159,9 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 65 | **Pow(x, n)** | `O(logN)` | `O(1)` | [Day_65_Powx_n.cpp](Math/Day_65_Powx_n.cpp) |
 | Day 83 | **Excel Sheet Column Title** | `O(log26(columnNumber))` | `O(1)` | [Day_83_Excel_Sheet_Column_Title.cpp](Math/Day_83_Excel_Sheet_Column_Title.cpp) |
 | Day 85 | **Excel Sheet Column Number** | `O(L)` | `O(1)` | [Day_85_Excel_Sheet_Column_Number.cpp](Math/Day_85_Excel_Sheet_Column_Number.cpp) |
+| Day 105 | **Happy Number** | `O(log n)` | `O(1)` | [Day_105_Happy_Number.cpp](Math/Day_105_Happy_Number.cpp) |
+| Day 121 | **Add Digits** | `O(1)` | `O(1)` | [Day_121_Add_Digits.cpp](Math/Day_121_Add_Digits.cpp) |
+| Day 122 | **Ugly Number** | `O(log n)` | `O(1)` | [Day_122_Ugly_Number.cpp](Math/Day_122_Ugly_Number.cpp) |
 
 ### <a id="matrix"></a>Matrix (5 Problems)
 
@@ -166,14 +179,16 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | :--- | :--- | :--- | :--- | :--- |
 | Day 88 | **Sort Colors** | `O(N)` | `O(1)` | [Day_88_Sort_Colors.cpp](Sorting/Day_88_Sort_Colors.cpp) |
 
-### <a id="stack"></a>Stack (2 Problems)
+### <a id="stack"></a>Stack (4 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
 | Day 5 | **Valid Parentheses** | `O(n)` | `O(n) — In the worst-case scenario, the stack stores up to n/2 characters.` | [Day_5_Valid_Parentheses.cpp](Stack/Day_5_Valid_Parentheses.cpp) |
 | Day 75 | **Simplify Path** | `O(N)` | `O(N)` | [Day_75_Simplify_Path.cpp](Stack/Day_75_Simplify_Path.cpp) |
+| Day 113 | **Implement Stack using Queues** | `push: O(N), pop/top/empty: O(1)` | `O(1)` | [Day_113_Implement_Stack_using_Queues.cpp](Stack/Day_113_Implement_Stack_using_Queues.cpp) |
+| Day 117 | **Implement Queue using Stacks** | `push/empty: O(1), pop/peek: Amortized O(1)` | `O(1)` | [Day_117_Implement_Queue_using_Stacks.cpp](Stack/Day_117_Implement_Queue_using_Stacks.cpp) |
 
-### <a id="strings"></a>Strings (9 Problems)
+### <a id="strings"></a>Strings (12 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -186,8 +201,11 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 33 | **Longest Substring Without Repeating Characters** | `O(N)` | `O(1)` | [Day_33_Longest_Substring_Without_Repeating_Characters.cpp](Strings/Day_33_Longest_Substring_Without_Repeating_Characters.cpp) |
 | Day 54 | **Count and Say** | `O(2^n)` | `O(2^n)` | [Day_54_Count_and_Say.cpp](Strings/Day_54_Count_and_Say.cpp) |
 | Day 86 | **Substring with Concatenation of All Words** | `O(∣S∣+M⋅L)` | `O(M⋅L)` | [Day_86_Substring_with_Concatenation_of_All_Words.cpp](Strings/Day_86_Substring_with_Concatenation_of_All_Words.cpp) |
+| Day 107 | **Isomorphic Strings** | `O(N)` | `O(1)` | [Day_107_Isomorphic_Strings.cpp](Strings/Day_107_Isomorphic_Strings.cpp) |
+| Day 119 | **Valid Anagram** | `O(N)` | `O(1)` | [Day_119_Valid_Anagram.cpp](Strings/Day_119_Valid_Anagram.cpp) |
+| Day 126 | **Word Pattern** | `O(N + M)` | `O(1)` | [Day_126_Word_Pattern.cpp](Strings/Day_126_Word_Pattern.cpp) |
 
-### <a id="trees"></a>Trees (11 Problems)
+### <a id="trees"></a>Trees (14 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -202,8 +220,11 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 78 | **Binary Tree Preorder Traversal** | `O(N)` | `O(H)` | [Day_78_Binary_Tree_Preorder_Traversal.cpp](Trees/Day_78_Binary_Tree_Preorder_Traversal.cpp) |
 | Day 79 | **Binary Tree Postorder Traversal** | `O(N)` | `O(H) auxiliary space — Strict call/stack memory usage ( O(logN) average, O(N) worst-case).` | [Day_79_Binary_Tree_Postorder_Traversal.cpp](Trees/Day_79_Binary_Tree_Postorder_Traversal.cpp) |
 | Day 104 | **Unique Binary Search Trees II** | `O( n 3/2 4 n) — Strictly bounded by the total number of generated tree nodes across all unique BST topologies.` | `O( n 3/2 4 n) auxiliary space — Stores C nunique trees and memoization pointers.` | [Day_104_Unique_Binary_Search_Trees_II.cpp](Trees/Day_104_Unique_Binary_Search_Trees_II.cpp) |
+| Day 112 | **Validate Binary Search Tree** | `O(N)` | `O(H)` | [Day_112_Validate_Binary_Search_Tree.cpp](Trees/Day_112_Validate_Binary_Search_Tree.cpp) |
+| Day 114 | **Invert Binary Tree** | `O(N)` | `O(H)` | [Day_114_Invert_Binary_Tree.cpp](Trees/Day_114_Invert_Binary_Tree.cpp) |
+| Day 120 | **Binary Tree Paths** | `O(N * H)` | `O(H)` | [Day_120_Binary_Tree_Paths.cpp](Trees/Day_120_Binary_Tree_Paths.cpp) |
 
-### <a id="two_pointers"></a>Two Pointers (10 Problems)
+### <a id="two_pointers"></a>Two Pointers (11 Problems)
 
 | Day | Problem Name | Time Complexity | Space Complexity | Solution File |
 | :--- | :--- | :--- | :--- | :--- |
@@ -217,6 +238,7 @@ A structured, production-grade repository containing **104 LeetCode problem solu
 | Day 39 | **Next Permutation** | `O(N)` | `O(1)` | [Day_39_Next_Permutation.cpp](Two_Pointers/Day_39_Next_Permutation.cpp) |
 | Day 55 | **Valid Palindrome** | `O(N)` | `O(1)` | [Day_55_Valid_Palindrome.cpp](Two_Pointers/Day_55_Valid_Palindrome.cpp) |
 | Day 93 | **Remove Duplicates from Sorted Array II** | `O(N)` | `O(1)` | [Day_93_Remove_Duplicates_from_Sorted_Array_II.cpp](Two_Pointers/Day_93_Remove_Duplicates_from_Sorted_Array_II.cpp) |
+| Day 125 | **Move Zeroes** | `O(N)` | `O(1)` | [Day_125_Move_Zeroes.cpp](Two_Pointers/Day_125_Move_Zeroes.cpp) |
 
 ---
 
